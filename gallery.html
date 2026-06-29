@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/navbar.css" />
+
+
+    <style>
+        .gallery-container {
+            height: 100vh;
+            background-size: cover;
+            background-image: url("https://i.pinimg.com/736x/6f/bb/64/6fbb6443dba4dfc0882070eb31386a5d.jpg");
+            animation: bgSlider 12s linear infinite;
+        }
+
+        @keyframes bgSlider {
+            0% {
+                background-image: url("https://i.pinimg.com/736x/c8/bc/6b/c8bc6bbf0bdedae0fa2623ee0c6fa749.jpg");
+            }
+            25%{
+                background-image: url("https://i.pinimg.com/1200x/be/06/8b/be068b572e0be145fa97fe58d5580d3a.jpg");
+            } 
+            50%{
+                background-image: url("https://i.pinimg.com/736x/2f/b2/1c/2fb21cd07e220df00bd05220b98e812d.jpg");
+            }
+            75%{
+                background-image: url("https://i.pinimg.com/736x/59/f9/ba/59f9babb103ec0afb415b93ab50418c4.jpg");
+            }
+            100%{
+                background-image: url("https://i.pinimg.com/736x/74/c0/aa/74c0aa26e4ba9ffbfae50450d98b8cad.jpg");
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="header-container">
+        <div>
+            <img src="./css/images/black logo.png" class="logo" />
+        </div>
+
+        <nav class="nav-container">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="Products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+
+    </header>
+
+    <div class="gallery-container">
+
+    </div>
+</body>
+
+</html>
